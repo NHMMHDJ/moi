@@ -58,8 +58,8 @@ Valider mon diplôme, puis continuer mes études en école d'ingénieurs ou en m
 
 ⚽ En dehors de l'écran
 
-Football depuis 18 ans (capitaine d'équipe, niveau R1), échecs (pic à 1100 Elo en 2023), cinéma.
+Football depuis 18 ans , échecs (pic à 1100 Elo en 2023).
 
 📫 Me contacter
 ✉️ mehadjinahim@gmail.com
-💼 LinkedIn : à compléter
+💼 LinkedIn : (https://www.linkedin.com/public-profile/settings/?trk=d_flagship3_profile_self_view_public_profile&lipi=urn%3Ali%3Apage%3Ad_flagship3_profile_view_base%3BmY6B3eXZRKWIJFy4o5wr7A%3D%3D)
