@@ -43,10 +43,12 @@ Audit en Purple Team : audit d'un domaine Active Directory avec PingCastle, puis
 Automatisation Ansible : playbooks pour préparer un serveur Debian et le joindre au domaine Active Directory.
 Intégration Linux / Windows : Debian jointe au domaine (realmd, sssd), partage Samba avec droits AD, authentification unique Kerberos sur Apache.
 PowerShell : Windows Server Core, import d'utilisateurs depuis un fichier CSV, scripts réutilisables.
+
 💼 Expériences
 LyovaTech (PME), stage de 8 semaines, 2026 : application web collaborative de gestion de tâches, mise en place du serveur à distance, audit de sécurité après déploiement.
 TotalEnergies, site de Carling, stage de 6 semaines, 2024 : serveur de déploiement Linux en PXE, installation de switchs Cisco, gestion des comptes (moindre privilège).
 Stage à Saint-Avold, 2 semaines : déploiement d'une même image système sur plusieurs PC pour une école, câblage et équipements.
+
 🎓 Formation
 BUT Informatique – Parcours DACS (Déploiement d'Applications Communicantes et Sécurisées), Université de Lorraine – IUT de Metz, 2026 – aujourd'hui
 BUT Informatique – Passerelle, Université de Lorraine – IUT de Metz, 2025 – 2026
